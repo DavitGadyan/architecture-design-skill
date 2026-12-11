@@ -1,0 +1,5 @@
+architecture-design-workspace/
+*-architecture-shots/
+*-architecture-check.json
+.playwright-mcp/
+__pycache__/
